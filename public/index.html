@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="fa" dir="rtl" data-theme="light">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Toranj Clinic — کلینیک ترنج | Demo booking</title>
+<meta name="description" content="Toranj Clinic — a fictional clinic. Portfolio demo: online appointment booking with Solar Hijri calendar, reschedule/cancel by code, simulated reminders and an admin panel.">
+<meta name="theme-color" content="#f4f3ee">
+<meta property="og:title" content="Toranj Clinic — Demo online booking">
+<meta property="og:description" content="Bilingual appointment booking demo with Persian calendar, reminders and admin panel.">
+<meta property="og:image" content="/img/hero.webp">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="preload" href="/fonts/Vazirmatn-Regular.woff2" as="font" type="font/woff2" crossorigin>
+<script>
+  (function () { try { var t = JSON.parse(localStorage.getItem('toranj:theme')); var l = JSON.parse(localStorage.getItem('toranj:lang'));
+    if (!t) t = matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+    document.documentElement.dataset.theme = t; if (l === 'en') { document.documentElement.lang = 'en'; document.documentElement.dir = 'ltr'; } } catch (e) { } })();
+</script>
+<link rel="stylesheet" href="/styles.css?v=1">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<div id="app"></div>
+<script src="/core.js?v=1"></script>
+<script src="/app.js?v=1"></script>
+</body>
+</html>
